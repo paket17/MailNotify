@@ -24,6 +24,23 @@ public class TrayMenuPresenterTests
     }
 
     [Fact]
+    public void OpenWebCalendar_DoesNotThrow_WhenNoUrlConfigured()
+    {
+        settingsProvider.MailUrl.Returns(string.Empty);
+        var presenter = new TrayMenuPresenter(
+            appointmentStore,
+            settingsProvider,
+            scopeFactory,
+            logger,
+            autoStartService,
+            appLifetime);
+
+        var act = presenter.OpenWebCalendar;
+
+        act.Should().NotThrow();
+    }
+
+    [Fact]
     public void GetMenuModel_ReturnsDefaultTitle_AndEmptyMeetings_WhenNoAppointments()
     {
         var presenter = new TrayMenuPresenter(

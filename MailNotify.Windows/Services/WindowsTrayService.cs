@@ -118,6 +118,12 @@ public class WindowsTrayService(
             Text = menuPresenter.GetTooltipText()
         };
 
+        notifyIcon.MouseClick += (_, e) =>
+        {
+            if (e.Button == MouseButtons.Left)
+                menuPresenter.OpenWebCalendar();
+        };
+
         SystemEvents.UserPreferenceChanged += OnUserPreferenceChanged;
     }
 
@@ -234,7 +240,7 @@ public class WindowsTrayService(
             {
                 Padding = itemPadding
             };
-            openCalendarItem.Click += (_, _) => menuPresenter.OpenUrl(model.WebCalendarUrl!);
+            openCalendarItem.Click += (_, _) => menuPresenter.OpenWebCalendar();
             menu.Items.Add(openCalendarItem);
         }
 

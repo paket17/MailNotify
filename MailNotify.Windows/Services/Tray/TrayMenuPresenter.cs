@@ -113,6 +113,18 @@ public class TrayMenuPresenter(
         }
     }
 
+    public void OpenWebCalendar()
+    {
+        var url = BuildCalendarUrl(settingsProvider.MailUrl, traySettingsProvider?.CalendarUrl);
+        if (string.IsNullOrWhiteSpace(url))
+        {
+            logger.LogWarning("Cannot open web calendar: neither CalendarUrl nor MailUrl is configured");
+            return;
+        }
+
+        OpenUrl(url);
+    }
+
     public void ToggleAutoStart(bool enabled)
     {
         autoStartService?.SetEnabled(enabled);

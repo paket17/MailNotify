@@ -1,1 +1,7 @@
 * text eol=lf
+
+# Binary files must never be line-ending converted (CRLF->LF corrupts them)
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary

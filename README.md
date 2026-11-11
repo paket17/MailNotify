@@ -14,6 +14,7 @@
 - 🔔 Native Windows toast notifications
 - 🗓️ Notification summarizing upcoming meetings for today and new meetings added throughout the day
 - 🖥️ System tray integration: smart icon with auto-detected taskbar theme and real-time hover status
+- 🖱️ Left-click on the tray icon opens the web calendar
 - 📋 Quick-access tray menu (right-click): browse meetings, open call links, and manage settings
 - 🔐 Windows authentication (Single Sign-On, no password prompts)
 - ⚙️ Runs quietly in the background
@@ -76,6 +77,9 @@ When launched, the application resides in the Windows system tray (notification 
   * In a meeting now: `Now: 09:00 (Subject)` — end time of current meeting;
   * No active meeting, but upcoming meetings exist: `Next: 10:30 (Subject)` — start time and subject of the next meeting;
   * No more meetings today: `No upcoming meetings`.
+
+### 🖱️ Left-Click
+Left-clicking the tray icon opens the web calendar in your browser (`CalendarUrl`, or `MailUrl` if it is not set).
 
 ### 📋 Quick-Access Context Menu (Right-Click)
 Right-clicking the tray icon opens a modern Windows-styled context menu:
