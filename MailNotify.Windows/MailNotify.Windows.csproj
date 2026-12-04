@@ -5,6 +5,7 @@
     <AssemblyName>MailNotify</AssemblyName>
     <AssemblyTitle>MailNotify</AssemblyTitle>
     <Product>MailNotify</Product>
+    <Version>1.7</Version>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWindowsForms>true</UseWindowsForms>
